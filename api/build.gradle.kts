@@ -8,7 +8,7 @@ plugins {
     id("org.jetbrains.dokka") version "2.0.0"
     id("com.vanniktech.maven.publish") version "0.32.0"
     signing
-    kotlin("plugin.serialization") version "2.2.0"
+    kotlin("plugin.serialization") version "2.5.0"
 }
 
 group = "host.minestudio"
